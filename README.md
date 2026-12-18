@@ -1,6 +1,6 @@
 # Konstantinos Plassaras
 
-Software engineer working on AI/ML and full-stack systems. CS student at **University of York** and Junior AI/Software Engineer at **DeepNexus S.A.** in Athens, Greece. Interested in machine learning, computer graphics and backend systems.
+Software engineer working on AI/ML and full-stack systems at **DeepNexus S.A.** in Athens, Greece. Interested in machine learning, computer graphics and backend systems.
 
 [LinkedIn](https://www.linkedin.com/in/konstantinos-plassaras/) · [Email](mailto:kplassaras@outlook.com)
 
